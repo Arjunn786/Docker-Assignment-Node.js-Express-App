@@ -1,0 +1,23 @@
+{
+  "name": "docker-assignment-nodejs-express-app",
+  "version": "1.0.0",
+  "description": "A simple Node.js Express app that returns 'Hello Docker!' for Docker assignment.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Arjunn786/Docker-Assignment-Node.js-Express-App.git"
+  },
+  "keywords": ["docker", "nodejs", "express", "assignment"],
+  "author": "Arjun Anand",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Arjunn786/Docker-Assignment-Node.js-Express-App/issues"
+  },
+  "homepage": "https://github.com/Arjunn786/Docker-Assignment-Node.js-Express-App#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
